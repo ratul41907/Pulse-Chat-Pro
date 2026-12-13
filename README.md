@@ -262,9 +262,9 @@ PulseChat Pro is an **educational local IPC demonstration**, not a production-re
 **Course:** CSE 323 — Operating Systems Design  
 **Faculty:** Dr. Md Mansur ul Mulk [MSLK], Associate Professor, ECE
 
-| Student | ID | Contribution areas |
-|---|---|---|
-| **Arafat Zaman Ratul** | `2311539042` | IPC architecture, TCP broker, queue and acknowledgment logic, process-monitoring integration |
+| Student | ID | 
+|---|---|
+| **Arafat Zaman Ratul** | `2311539042` | 
 
 
 *Update the contribution descriptions if the division of work changes before submission.*
