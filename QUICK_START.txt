@@ -1,0 +1,30 @@
+PULSECHAT PRO — GROUP 8 — QUICK START (WSL UBUNTU)
+
+FIRST TIME (if ZIP is in Windows Downloads):
+  cd ~
+  unzip /mnt/c/Users/USER/Downloads/PulseChat_Pro_Group8.zip
+
+EVERY TIME — OPEN THREE UBUNTU TERMINALS
+
+TERMINAL 1 (SERVER):
+  cd ~/PulseChat_Pro_Group8
+  python3 server.py
+
+TERMINAL 2 (ALICE):
+  cd ~/PulseChat_Pro_Group8
+  python3 client.py --name Alice --web-port 8001
+
+TERMINAL 3 (BOB):
+  cd ~/PulseChat_Pro_Group8
+  python3 client.py --name Bob --web-port 8002
+
+BROWSER: http://localhost:8001 and http://localhost:8002
+
+OPTIONAL CHARLIE (Terminal 4):
+  cd ~/PulseChat_Pro_Group8
+  python3 client.py --name Charlie --web-port 8003
+
+SHOW ACTUAL LINUX PROCESSES:
+  ps -ef | grep '[p]ython3'
+
+STOP: Ctrl+C in client terminals first, then server.
