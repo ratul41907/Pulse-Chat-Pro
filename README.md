@@ -186,17 +186,7 @@ python3 client.py --name Charlie --web-port 8003
 
 Open [http://localhost:8003](http://localhost:8003). In Alice's **Send to** selector, choose Charlie and send a private message. Charlie should receive it; Bob should not.
 
-## 🎬 Recommended Live Demonstration
 
-A short demonstration can show the key OS concepts in this order:
-
-1. Start the broker, Alice and Bob in three separate Ubuntu terminals.
-2. Open both browser interfaces and show the connected-user list.
-3. Send a group message from Alice to Bob; show the queue, route and acknowledgment events.
-4. Reply from Bob to Alice to demonstrate bidirectional communication.
-5. Start Charlie and send a private message to Charlie; confirm Bob does not receive it.
-6. Type in one chat window and show the temporary typing indicator in the recipient's window.
-7. Show the process monitor and compare its PIDs with the Linux process list:
 
    ```bash
    ps -ef | grep '[p]ython3'
@@ -232,7 +222,7 @@ PASS: bidirectional messaging
 ## 📁 Project Structure
 
 ```text
-PulseChat_Pro_Group8/
+Pulse Chat Pro/
 ├── server.py                 # TCP broker, client handlers, FIFO queue and ACK tracking
 ├── client.py                 # Per-user TCP client, local HTTP server and /proc monitor
 ├── static/
@@ -275,7 +265,7 @@ PulseChat Pro is an **educational local IPC demonstration**, not a production-re
 | Student | ID | Contribution areas |
 |---|---|---|
 | **Arafat Zaman Ratul** | `2311539042` | IPC architecture, TCP broker, queue and acknowledgment logic, process-monitoring integration |
-| **Md. Al-Amin** | `2131585642` | Browser interface, client-side interactions, live indicators, testing and demonstration |
+
 
 *Update the contribution descriptions if the division of work changes before submission.*
 
